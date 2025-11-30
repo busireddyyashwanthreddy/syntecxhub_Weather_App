@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Weather App</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="container">
+      <div class="search-box">
+        <input type="text" id="cityInput" placeholder="Search for a city..." />
+      </div>
+
+      <div id="errorMessage"></div>
+      <div id="loadingMessage" class="loading">Loading weather data...</div>
+      <div id="weatherContent" style="display: none">
+        <div class="main-content">
+          <div class="left-section">
+            <div class="current-weather">
+              <div class="location">
+                <svg class="location-icon" viewBox="0 0 24 24">
+                  <path
+                    fill="currentColor"
+                    d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"
+                  />
+                </svg>
+                <h1 class="city-name" id="cityName">Madrid</h1>
+              </div>
+
+              <div class="temp-display">
+                <div class="temperature" id="temperature">31°</div>
+                <div class="weather-icon" id="mainWeatherIcon">☀️</div>
+              </div>
+
+              <div class="weather-description" id="weatherDescription">
+                Clear Sky
+              </div>
+            </div>
+
+            <div class="hourly-forecast">
+              <h3 class="section-title">Hourly Forecast</h3>
+              <div class="hourly-items" id="hourlyForecast">
+                <!-- Hourly items will be inserted here -->
+              </div>
+            </div>
+
+            <div class="details-grid">
+              <div class="detail-card">
+                <div class="detail-label">Humidity</div>
+                <div class="detail-value" id="humidity">
+                  0<span class="detail-unit">%</span>
+                </div>
+              </div>
+              <div class="detail-card">
+                <div class="detail-label">Wind Speed</div>
+                <div class="detail-value" id="windSpeed">
+                  0<span class="detail-unit"> km/h</span>
+                </div>
+              </div>
+              <div class="detail-card">
+                <div class="detail-label">Pressure</div>
+                <div class="detail-value" id="pressure">
+                  0<span class="detail-unit"> hPa</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="right-section" id="forecastSection">
+            <!-- 5-day forecast will be inserted here -->
+          </div>
+        </div>
+      </div>
+    </div>
+    <script src="./app.js"></script>
+  </body>
+</html>
